@@ -1,0 +1,32 @@
+# Baseline oficial (permitido)
+!docs/baseline_v1/**
+
+# Excluir material no oficial
+docs/legacy/
+docs/referencial/
+docs/historico/
+
+# Referencias OpenProcurement fuera del baseline
+openprocurement*/
+docs/referencial/openprocurement/
+
+# Legacy y dumps
+*.sql
+*.zip
+*.exe
+*.mp4
+*.bak
+*.tmp
+
+# Entornos y secretos
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / SO
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
