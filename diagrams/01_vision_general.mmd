@@ -1,0 +1,15 @@
+graph TD
+    A[ERP Gubernamental de Abastecimiento] --> B[Compras / Adquisiciones]
+    A --> C[Inventarios / Almacenes]
+    A --> D[Asignacion / Resguardos]
+
+    A --> E[Auditoria]
+    A --> F[Autorizaciones]
+    A --> G[Antifraude]
+
+    B --> C
+    C --> D
+
+    E --> B
+    E --> C
+    E --> D

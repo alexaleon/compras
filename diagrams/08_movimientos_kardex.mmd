@@ -1,0 +1,11 @@
+graph TD
+    M[Movimiento] --> K[Kardex]
+
+    M --> EN[Entrada]
+    M --> SA[Salida]
+    M --> TR[Transferencia]
+    M --> AJ[Ajuste]
+    M --> BA[Baja]
+    M --> RE[Reparacion]
+
+    K -->|Siempre| DOC[Documento]

@@ -1,0 +1,10 @@
+graph TD
+    OP[Operacion] --> AU[Autorizacion]
+
+    AU --> S1[Supervisor]
+    S1 --> S2[Jefe de Area]
+    S2 --> S3[Director]
+    S3 --> CO[Comite]
+
+    AU -->|Delegacion| DE[Delegado]
+    AU -->|Escalamiento| ES[Escala Jerarquica]

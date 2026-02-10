@@ -1,0 +1,12 @@
+graph TD
+    AC[Accion] --> LOG[Bitacora de Auditoria]
+
+    LOG --> Q[Quien]
+    LOG --> C[Cuando]
+    LOG --> D[Antes / Despues]
+
+    LOG --> AF[Reglas Antifraude]
+
+    AF --> R1[Separacion de Funciones]
+    AF --> R2[Doble Validacion]
+    AF --> R3[Patrones Anomalos]

@@ -1,0 +1,6 @@
+graph TD
+    AL[Almacen] --> UB[Ubicacion]
+    UB --> EX[Existencia]
+
+    EX -->|Consumible| CO[Cantidad]
+    EX -->|Patrimonial| SE[Articulo Seriado]

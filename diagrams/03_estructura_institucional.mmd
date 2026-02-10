@@ -1,0 +1,8 @@
+graph TD
+    I[Institucion] --> UA[Unidad Administrativa]
+    UA --> AR[Area]
+    AR --> US[Persona / Usuario]
+
+    US -->|Solicita| P[Proceso]
+    US -->|Autoriza| AU[Autorizacion]
+    US -->|Recibe| R[Resguardo]
